@@ -1,0 +1,93 @@
+*{
+	background-color:green;
+}
+ .body{
+	display:flex;
+	justify-content: center;
+	align-items: center;
+ }
+ .mess,.name{
+	margin-top: 50px;
+	display: inline;
+	display:flex;
+	justify-content: center;
+	align-items: center;
+ }
+.home{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.container{
+	margin-top : 10px;
+	height: 52vmin;
+	width: 52vmin;
+	background-color:none;
+	
+	gap: 10px;
+	display:flex;
+	justify-content: center;
+	align-items: center;	
+	flex-wrap: wrap ;
+	
+}
+.box{
+	height:15vmin;
+	width: 15vmin;
+	font-size:3rem;
+	border-radius: 10px;
+	align-items: center;
+	background-color: rgb(212, 206, 206);
+	border-width:1px;
+	border-color: black;
+	border-style: solid;
+	display: flex;
+	justify-content: center;
+	align-items: center;	
+
+}
+.box:hover{
+	background-color: yellow;
+	height: 15.5min;
+	width: 15.5vmin;}
+.but{
+    display:inline;
+	display: flex;
+	justify-content: center;
+	margin-top : 20px;
+}
+#but:hover{
+    background-color: red;
+	color : black;
+}
+.hide{
+	display : none;
+}
+#but{
+	height:50px;
+	width:100px;
+	color :red;
+	background-color : blue;
+}
+.con{
+	display : none;
+}
+@media screen and (max-width : 412px ) { 
+
+	.container{
+		height : 15rem;
+		width : 15rem;
+	 }
+	 .box{
+		height:4rem;
+		width: 4rem;
+	 }
+	 .box:hover{
+		background-color: yellow;
+		height: 4.2rem;
+		width: 4.2rem;
+	}
+	
+}
+
